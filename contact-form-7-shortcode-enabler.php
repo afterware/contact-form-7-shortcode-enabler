@@ -1,9 +1,13 @@
 <?php
 /*
-Plugin Name: Contact Form 7 Shortcode Enabler 
-Plugin URI: #
+Plugin Name: Contact Form 7 Shortcode Enabler (Afterware maintained)
+Plugin URI: https://afterware.io/plugins/contact-form-7-shortcode-enabler
 Description: This plugin enables the usage of external shortcuts inside Contact Form 7 Forms.
-Version: 1.1
+Version: 1.1.0.1
+Afterware Changes: Modified by Afterware on 2026-11-17.
+Update URI: https://updates.afterware.io/contact-form-7-shortcode-enabler
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
 Author: Tobias Zimpel (TZ Media)
 Author URI: http://www.tobias-zimpel.de
 License: GPLv2 or later.
